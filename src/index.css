@@ -1,0 +1,210 @@
+/* 🌿 Estilo general */
+body {
+  margin: 0;
+  font-family: "Inter", "Roboto", "Oxygen", "Ubuntu", "Helvetica Neue", sans-serif;
+  background-color: #f5f6fa;
+  color: #2d3436;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 🔠 Título principal */
+.title {
+  color: #2f3640;
+  font-size: 44px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 40px 0 20px 0;
+  letter-spacing: 1px;
+}
+
+/* 🖼️ Imagen principal */
+.img-home {
+  width: 450px;
+  max-width: 90%;
+  display: block;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔍 Botón */
+.btn-search {
+  background-color: #1ba94c;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 10px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(27, 169, 76, 0.3);
+}
+
+.btn-search:hover {
+  background-color: #ffffff;
+  border: 2px solid #1ba94c;
+  color: #1ba94c;
+  box-shadow: 0 4px 16px rgba(27, 169, 76, 0.4);
+  transform: translateY(-2px);
+}
+
+/* 👥 Sección de personajes */
+.characters {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+.characters h1 {
+  margin-top: 0;
+  color: #333;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* 📦 Contenedor principal */
+.container-characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding-bottom: 50px;
+}
+
+/* 🧍 Tarjeta de personaje */
+.character-container {
+  display: flex;
+  flex-direction: row;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.character-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.character-container img {
+  width: 40%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.character-container div:last-child {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+.character-container h3 {
+  margin: 10px 0 5px 0;
+  color: #2f3640;
+  font-size: 20px;
+}
+
+.character-container h6 {
+  margin: 0 0 10px 0;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+}
+
+.character-container .dead,
+.character-container .alive {
+  height: 0.6rem;
+  width: 0.6rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.character-container .dead {
+  background: #d63d2e;
+}
+
+.character-container .alive {
+  background: #55cc44;
+}
+
+.character-container p {
+  font-size: 16px;
+  margin: 6px 0;
+  color: #666;
+}
+
+/* ⚙️ Detalles menores */
+.text-grey {
+  color: #9e9e9e;
+}
+
+.back-home {
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 15px;
+  color: #1ba94c;
+  transition: color 0.3s ease;
+}
+
+.back-home:hover {
+  color: #14863a;
+}
+
+/* 📑 Navegación entre páginas */
+.paginas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+/* 🔎 Barra de búsqueda */
+.busqueda {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.busqueda input {
+  width: 60%;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.busqueda input:focus {
+  border-color: #1ba94c;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .characters {
+    padding: 20px;
+  }
+
+  .character-container {
+    flex-direction: column;
+  }
+
+  .character-container img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .busqueda input {
+    width: 100%;
+  }
+
+  .paginas {
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+}
